@@ -1,0 +1,36 @@
+{
+  "name": "haze-method-mp4-patcher",
+  "version": "1.0.0",
+  "description": "Zero-dependency ISO-BMFF MP4/MOV FastStart container patcher (32-bit stco & 64-bit co64) and real FPS/bitrate/HDR inspector for TikTok Studio uploads.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./inspector": "./src/mp4-inspector.js",
+    "./faststart": "./src/mp4-faststart.js"
+  },
+  "bin": {
+    "haze-mp4": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/mp4.test.mjs"
+  },
+  "keywords": [
+    "haze-method",
+    "tiktok-hd",
+    "tiktok-120fps",
+    "mp4-faststart",
+    "iso-bmff",
+    "stco",
+    "co64",
+    "alight-motion",
+    "video-quality-checker",
+    "browser-local"
+  ],
+  "homepage": "https://hazemethod.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hutton1108upup/haze-method-mp4-patcher.git"
+  },
+  "license": "MIT"
+}
